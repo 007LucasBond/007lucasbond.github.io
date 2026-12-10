@@ -1,4 +1,6 @@
 html, body {
+    background-color: #F4F4F5;
+    color: #18181B;
     font-family: "Google Sans", sans-serif;
     overflow-x: hidden;
 }
@@ -44,6 +46,8 @@ hr {
 }
 
 footer {
+    margin-top: auto;
+    background-color: #e4e4e7;
     padding: 10px 0;
     text-align: center;
 }
