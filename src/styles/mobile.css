@@ -9,33 +9,47 @@ body {
 }
 
 h1 {
-    font-size: clamp(1.5rem, 6vw, 2rem);
-    overflow-wrap: anywhere;
+    font-size: clamp(1.75rem, 7vw, 2.25rem);
+    margin: 24px 0 20px;
 }
 
 .profile-img {
-    width: 150px;
-    max-width: 100%;
-    aspect-ratio: 1;
-    object-fit: cover;
+    width: 250px;
+    border: 4px solid #ffffff;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08)
+}
+
+.who-im-i p {
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 16px 0;
+}
+
+.technologies {
+    margin-top: 12px;
 }
 
 .technologies-img {
-    max-width: 100%;
+    width: 100%;
+    max-width: 450px;
+    height: auto;
 }
 
-.projects a, footer a {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    min-height: 44px;
-    padding: 0 8px;
+.technologies h3, .projects h3 {
+    font-size: 1.15rem;
+    margin-bottom: 14px;
+}
+
+
+.projects {
+    width: 100%;
+    margin: 16px 0 32px;
 }
 
 footer {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 4px 16px;
+    flex-direction: column;
+    gap: 6px;
+    padding: 20px 16px;
+    border-top: 1px solid #d4d4d8;
 }
